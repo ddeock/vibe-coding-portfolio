@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>leFolio – Markus Räikkönen | Product Designer</title>
+  <meta name="description"
+    content="Markus Räikkönen is a freelance product designer specializing in user research, visual design, user testing, and prototyping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo" id="logo-link">
+        <span class="logo-icon">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+            <circle cx="14" cy="14" r="14" fill="#6C3AE8" />
+            <circle cx="14" cy="14" r="7" fill="white" />
+            <circle cx="14" cy="14" r="3" fill="#6C3AE8" />
+          </svg>
+        </span>
+        <span class="logo-text">le<strong>Folio</strong></span>
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active" id="nav-home">About Me</a>
+        <a href="#services" class="nav-link" id="nav-services">Services</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+      <!-- Geometric background shapes -->
+      <div class="geo geo-purple" aria-hidden="true"></div>
+      <div class="geo geo-yellow" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-label">Product Designer</p>
+        <h1 class="hero-title">Markus<br />Räikkönen</h1>
+        <p class="hero-sub">I am a freelance product designer. Let's work together.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary" id="hero-contact-btn">Contact Me</a>
+          <a href="#" class="btn btn-outline" id="hero-cv-btn">Download CV</a>
+        </div>
+        <!-- Slide dots -->
+        <div class="slide-dots" role="tablist" aria-label="슬라이드">
+          <button class="dot active" role="tab" aria-selected="true" aria-label="슬라이드 1"></button>
+          <button class="dot" role="tab" aria-selected="false" aria-label="슬라이드 2"></button>
+          <button class="dot" role="tab" aria-selected="false" aria-label="슬라이드 3"></button>
+          <button class="dot" role="tab" aria-selected="false" aria-label="슬라이드 4"></button>
+          <button class="dot" role="tab" aria-selected="false" aria-label="슬라이드 5"></button>
+        </div>
+        <!-- Decorative dot grid -->
+        <div class="dot-grid" aria-hidden="true">
+          <svg width="80" height="60" viewBox="0 0 80 60">
+            <defs>
+              <pattern id="dots" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.5" fill="#6C3AE8" opacity="0.3" />
+              </pattern>
+            </defs>
+            <rect width="80" height="60" fill="url(#dots)" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Hero image area -->
+      <div class="hero-image-wrap">
+        <div class="hero-img-bg"></div>
+        <img
+          src="hero.png"
+          alt="Markus Räikkönen – Product Designer" class="hero-img" id="hero-img" />
+        <!-- Decorative circles -->
+        <div class="deco-circles" aria-hidden="true">
+          <span class="deco-circle c1"></span>
+          <span class="deco-circle c2"></span>
+          <span class="deco-circle c3"></span>
+          <span class="deco-circle c4"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="services">
+      <!-- Service cards (left) -->
+      <div class="services-cards">
+        <div class="service-card" id="card-research" tabindex="0">
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="12" stroke="#6C3AE8" stroke-width="2.5" />
+              <path d="M29 29l8 8" stroke="#6C3AE8" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="18" cy="18" r="4" stroke="#6C3AE8" stroke-width="2" />
+              <path d="M14 22c0-2 2-4 4-4" stroke="#6C3AE8" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <p class="card-label">User Research</p>
+        </div>
+
+        <div class="service-card" id="card-testing" tabindex="0">
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="12" width="20" height="26" rx="2" stroke="#6C3AE8" stroke-width="2.5" />
+              <path d="M14 20h12M14 25h8" stroke="#6C3AE8" stroke-width="2" stroke-linecap="round" />
+              <circle cx="30" cy="32" r="6" fill="#6C3AE8" opacity="0.15" stroke="#6C3AE8" stroke-width="2" />
+              <path d="M27.5 32l2 2 4-4" stroke="#6C3AE8" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <p class="card-label">User Testing</p>
+        </div>
+
+        <!-- connector line -->
+        <div class="connector-v" aria-hidden="true"></div>
+
+        <div class="service-card" id="card-visual" tabindex="0">
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="28" width="10" height="10" rx="2" fill="#6C3AE8" opacity="0.15" stroke="#6C3AE8"
+                stroke-width="2" />
+              <path d="M24 10c0 0 8 8 0 16" stroke="#6C3AE8" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="24" cy="10" r="4" fill="#6C3AE8" opacity="0.3" />
+              <path d="M30 24l6 8H24l6-8z" fill="#F5C518" opacity="0.7" />
+            </svg>
+          </div>
+          <p class="card-label">Visual Design</p>
+        </div>
+
+        <div class="service-card" id="card-proto" tabindex="0">
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="14" height="14" rx="3" stroke="#6C3AE8" stroke-width="2" />
+              <rect x="26" y="8" width="14" height="14" rx="3" stroke="#6C3AE8" stroke-width="2" />
+              <rect x="8" y="26" width="14" height="14" rx="3" stroke="#6C3AE8" stroke-width="2" />
+              <rect x="26" y="26" width="14" height="14" rx="3" stroke="#6C3AE8" stroke-width="2" />
+              <path d="M15 15l6 6M33 15l-6 6M15 33l6-6M33 33l-6-6" stroke="#6C3AE8" stroke-width="1.5"
+                stroke-linecap="round" opacity="0.5" />
+            </svg>
+          </div>
+          <p class="card-label">Prototyping</p>
+        </div>
+
+        <!-- connector horizontal -->
+        <div class="connector-h" aria-hidden="true"></div>
+      </div>
+
+      <!-- About text (right) -->
+      <div class="about-text" id="about-me">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Better design,<br />better experiences</h2>
+        <p class="section-body">
+          Lorem ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem ipsum has been the industry's standard dummy text
+          ever since the 1500s, when an unknown printer took a galley of type
+          and scrambled it to make a type specimen book.
+        </p>
+        <div class="about-cta">
+          <a href="#contact" class="btn btn-primary" id="about-contact-btn">Contact Me</a>
+          <a href="#" class="btn btn-outline" id="about-cv-btn">Download CV</a>
+        </div>
+        <!-- Triangle deco -->
+        <div class="triangle-deco" aria-hidden="true">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="30,4 56,52 4,52" stroke="#6C3AE8" stroke-width="2.5" fill="none" opacity="0.2" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+      <div class="skills-inner">
+        <!-- Left Side: Text and Buttons -->
+        <div class="skills-text">
+          <p class="skills-label"><span class="label-line"></span>MY SKILLS</p>
+          <h2 class="skills-title">Things I can do for<br/>my clients</h2>
+          <p class="skills-body">
+            From offering in-depth user research, to helping with design and testing, I can help bring your product to life.
+          </p>
+          <div class="skills-cta">
+            <a href="#contact" class="btn btn-primary" id="skills-hire-btn">Hire Me</a>
+            <a href="#" class="btn-text" id="skills-cv-btn">Download CV<span class="btn-line"></span></a>
+          </div>
+        </div>
+
+        <!-- Right Side: Cards with connector lines -->
+        <div class="skills-cards-wrap">
+          <div class="skills-cards">
+            <!-- Card 1 -->
+            <div class="skill-card">
+              <h3>Brand Identity</h3>
+              <p>Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type scrambled it make a type specimen book.</p>
+              <a href="#" class="explore-link">Explore More<span class="link-line"></span></a>
+            </div>
+            <!-- Card 2 -->
+            <div class="skill-card offset-top">
+              <h3>Product Design</h3>
+              <p>Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type scrambled it make a type specimen book.</p>
+              <a href="#" class="explore-link">Explore More<span class="link-line"></span></a>
+            </div>
+            <!-- Card 3 -->
+            <div class="skill-card">
+              <h3>Interaction Design</h3>
+              <p>Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type scrambled it make a type specimen book.</p>
+              <a href="#" class="explore-link">Explore More<span class="link-line"></span></a>
+            </div>
+            <!-- Card 4 -->
+            <div class="skill-card offset-top">
+              <h3>App Design</h3>
+              <p>Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type scrambled it make a type specimen book.</p>
+              <a href="#" class="explore-link">Explore More<span class="link-line"></span></a>
+            </div>
+          </div>
+          <!-- Dots decoration -->
+          <div class="skills-dots">
+            <svg width="60" height="60" viewBox="0 0 60 60">
+              <defs>
+                <pattern id="skills-dots-pattern" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+                  <circle cx="2" cy="2" r="2" fill="#6C3AE8" opacity="0.3"/>
+                </pattern>
+              </defs>
+              <rect width="60" height="60" fill="url(#skills-dots-pattern)"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+      <p class="section-label center">Projects</p>
+      <h2 class="section-title center">Selected Work</h2>
+      <div class="projects-grid">
+        <article class="project-card" id="project-1" tabindex="0">
+          <div class="project-img" style="background: linear-gradient(135deg,#6C3AE8,#a07af0);"></div>
+          <div class="project-info">
+            <span class="project-tag">UI/UX Design</span>
+            <h3>E-Commerce Redesign</h3>
+            <p>Complete overhaul of user flows and visual identity for a retail platform.</p>
+          </div>
+        </article>
+        <article class="project-card" id="project-2" tabindex="0">
+          <div class="project-img" style="background: linear-gradient(135deg,#F5C518,#ffdf70);"></div>
+          <div class="project-info">
+            <span class="project-tag">Product Design</span>
+            <h3>FinTech Dashboard</h3>
+            <p>Data-driven dashboard with an emphasis on clarity and accessibility.</p>
+          </div>
+        </article>
+        <article class="project-card" id="project-3" tabindex="0">
+          <div class="project-img" style="background: linear-gradient(135deg,#1dd3b0,#afebe5);"></div>
+          <div class="project-info">
+            <span class="project-tag">Mobile App</span>
+            <h3>Health & Wellness App</h3>
+            <p>Intuitive mobile experience for daily health tracking and goal setting.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <p class="section-label center">Contact</p>
+        <h2 class="section-title center">Let's Work Together</h2>
+        <p class="contact-sub">Have a project in mind? I'd love to hear about it.</p>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#" class="logo" id="footer-logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+            <circle cx="14" cy="14" r="14" fill="#6C3AE8" />
+            <circle cx="14" cy="14" r="7" fill="white" />
+            <circle cx="14" cy="14" r="3" fill="#6C3AE8" />
+          </svg>
+        </span>
+        <span class="logo-text">le<strong>Folio</strong></span>
+      </a>
+      <p class="footer-copy">© 2025 Markus Räikkönen. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" id="social-twitter" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+          </svg>
+        </a>
+        <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="#" class="social-link" id="social-dribbble" aria-label="Dribbble">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
+            <path
+              d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
